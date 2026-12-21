@@ -1,0 +1,113 @@
+{
+  "count": 470,
+  "categories": [
+    {
+      "id": "writing",
+      "en": "Writing",
+      "ar": "كتابة",
+      "count": 20
+    },
+    {
+      "id": "images",
+      "en": "Image generation",
+      "ar": "توليد الصور",
+      "count": 20
+    },
+    {
+      "id": "design",
+      "en": "Design",
+      "ar": "تصميم",
+      "count": 20
+    },
+    {
+      "id": "video",
+      "en": "Video & reels",
+      "ar": "فيديو وريلز",
+      "count": 20
+    },
+    {
+      "id": "videoprod",
+      "en": "Video production",
+      "ar": "انتاج الفيديوهات",
+      "count": 50
+    },
+    {
+      "id": "productphoto",
+      "en": "Product photography",
+      "ar": "صور المنتجات",
+      "count": 40
+    },
+    {
+      "id": "adsocial",
+      "en": "Ads & social",
+      "ar": "إعلانات وسوشيال",
+      "count": 40
+    },
+    {
+      "id": "exceldata",
+      "en": "Excel & data",
+      "ar": "إكسل وبيانات",
+      "count": 40
+    },
+    {
+      "id": "cvletters",
+      "en": "CV & cover letters",
+      "ar": "سيرة ذاتية وخطابات",
+      "count": 40
+    },
+    {
+      "id": "social",
+      "en": "Social posts",
+      "ar": "سوشيال ميديا",
+      "count": 20
+    },
+    {
+      "id": "marketing",
+      "en": "Marketing & copy",
+      "ar": "تسويق وكوبي",
+      "count": 20
+    },
+    {
+      "id": "coding",
+      "en": "Coding",
+      "ar": "برمجة",
+      "count": 20
+    },
+    {
+      "id": "data",
+      "en": "Data & Excel",
+      "ar": "بيانات وإكسل",
+      "count": 20
+    },
+    {
+      "id": "business",
+      "en": "Business & freelance",
+      "ar": "بيزنس وفريلانس",
+      "count": 20
+    },
+    {
+      "id": "study",
+      "en": "Study & research",
+      "ar": "دراسة وبحث",
+      "count": 20
+    },
+    {
+      "id": "career",
+      "en": "CV & jobs",
+      "ar": "CV ووظائف",
+      "count": 20
+    },
+    {
+      "id": "productivity",
+      "en": "Everyday productivity",
+      "ar": "إنتاجية يومية",
+      "count": 20
+    },
+    {
+      "id": "ecommerce",
+      "en": "E-commerce",
+      "ar": "متاجر ومنتجات",
+      "count": 20
+    }
+  ]
+}
