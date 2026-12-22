@@ -1,12 +1,12 @@
 # Prompt Library · مكتبة البرومبتات
 
-**470 ready-to-use AI prompts in 18 categories — Arabic and English, one Markdown file each.**
+**520 ready-to-use AI prompts in 18 categories — Arabic and English, one Markdown file each.**
 
 A prompt you can copy, fill in, and paste into any AI tool. Every prompt lives in its own file with the English text, the Arabic text, and the variables you need to fill. The same library is browsable and searchable at **[piclabs.app/prompts](https://piclabs.app/prompts)**.
 
 ## What's inside
 
-- 470 prompts, 18 category folders — every file holds the title, the English prompt, the Arabic prompt and its `[VARIABLES]`.
+- 520 prompts, 18 category folders — every file holds the title, the English prompt, the Arabic prompt and its `[VARIABLES]`.
 - Written to be specific: a role, a structure, and an output shape, not one vague line.
 - Works with ChatGPT, Claude, Gemini or any other assistant.
 - Arabic prompts are written in natural Arabic, not machine-translated from the English.
@@ -22,7 +22,7 @@ A prompt you can copy, fill in, and paste into any AI tool. Every prompt lives i
 
 | Folder | Section | القسم | Prompts |
 | --- | --- | --- | --- |
-| [`writing`](writing/) | Writing | كتابة | 20 |
+| [`writing`](writing/) | Writing | كتابة | 70 |
 | [`images`](images/) | Image generation | توليد الصور | 20 |
 | [`design`](design/) | Design | تصميم | 20 |
 | [`video`](video/) | Video & reels | فيديو وريلز | 20 |
@@ -40,7 +40,7 @@ A prompt you can copy, fill in, and paste into any AI tool. Every prompt lives i
 | [`career`](career/) | CV & jobs | CV ووظائف | 20 |
 | [`productivity`](productivity/) | Everyday productivity | إنتاجية يومية | 20 |
 | [`ecommerce`](ecommerce/) | E-commerce | متاجر ومنتجات | 20 |
-| **Total** | | | **470** |
+| **Total** | | | **520** |
 
 ## License
 
@@ -50,13 +50,13 @@ A prompt you can copy, fill in, and paste into any AI tool. Every prompt lives i
 
 ## العربية
 
-**470 برومبت جاهز للذكاء الاصطناعي في 18 قسم — عربي وإنجليزي، كل برومبت في ملف ماركداون لوحده.**
+**520 برومبت جاهز للذكاء الاصطناعي في 18 قسم — عربي وإنجليزي، كل برومبت في ملف ماركداون لوحده.**
 
 البرومبت بيتنسخ ويتظبط ويتلزق في أي أداة ذكاء اصطناعي. كل ملف فيه العنوان، النص الإنجليزي، النص العربي، والمتغيرات اللي تملّيها. نفس المكتبة موجودة للتصفح والبحث على **[piclabs.app/prompts](https://piclabs.app/prompts)**.
 
 ### إيه اللي جواها
 
-- 470 برومبت في 18 مجلد أقسام — كل ملف فيه العنوان والنص الإنجليزي والنص العربي والمتغيرات `[بين الأقواس]`.
+- 520 برومبت في 18 مجلد أقسام — كل ملف فيه العنوان والنص الإنجليزي والنص العربي والمتغيرات `[بين الأقواس]`.
 - كل برومبت محدد: دور، وبنية، وشكل المخرجات — مش سطر مبهم.
 - شغالة مع ChatGPT وClaude وGemini وأي مساعد تاني.
 - البرومبتات العربية مكتوبة بعربي طبيعي، مش مترجمة آليًا من الإنجليزي.
