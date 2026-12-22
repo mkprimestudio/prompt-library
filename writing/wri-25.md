@@ -17,3 +17,9 @@ Write an email negotiating the price of [SERVICE] from [QUOTED] to [TARGET]. Jus
 - `[QUOTED]`
 - `[SERVICE]`
 - `[TARGET]`
+
+## Note · ملاحظة
+
+تفاوض على السعر من غير ما تخسر الصفقة.
+
+A price negotiation that doesn't lose you the deal.

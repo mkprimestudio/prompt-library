@@ -15,3 +15,9 @@ Cut this text by 30% without losing any fact or promise: [PASTE]. Remove hedging
 ## Variables · المتغيرات
 
 - `[PASTE]`
+
+## Note · ملاحظة
+
+تنضيف نص من الحشو من غير ما يخسر معناه.
+
+Cut the padding without losing the meaning.

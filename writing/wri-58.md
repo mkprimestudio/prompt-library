@@ -16,3 +16,9 @@ Write an abandoned-cart email for [STORE] about [PRODUCT]. Subject line that isn
 
 - `[PRODUCT]`
 - `[STORE]`
+
+## Note · ملاحظة
+
+إيميل سلة متروكة من غير خصم.
+
+An abandoned-cart email with no discount.

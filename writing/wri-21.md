@@ -17,3 +17,9 @@ Write a cold email to [ROLE] at [COMPANY TYPE] about [WHAT YOU OFFER]. One subje
 - `[COMPANY TYPE]`
 - `[ROLE]`
 - `[WHAT YOU OFFER]`
+
+## Note · ملاحظة
+
+إيميل أول تواصل قصير بيرد عليه الناس.
+
+A short cold email people actually reply to.

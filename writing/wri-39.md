@@ -15,3 +15,9 @@ Write an About page for [COMPANY] in the founder's voice: why it started with on
 ## Variables · المتغيرات
 
 - `[COMPANY]`
+
+## Note · ملاحظة
+
+صفحة عن الشركة بتحكي قصة مش شعارات.
+
+An about page that tells a story, not slogans.

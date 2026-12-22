@@ -15,3 +15,9 @@ Write 10 interview questions for a [ROLE] role that reveal how someone actually 
 ## Variables · المتغيرات
 
 - `[ROLE]`
+
+## Note · ملاحظة
+
+أسئلة مقابلة بتكشف الشغل الحقيقي.
+
+Interview questions that reveal the real work.

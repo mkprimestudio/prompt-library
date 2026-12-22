@@ -15,3 +15,9 @@ Write a second follow-up to someone who didn't reply to my first email about [TO
 ## Variables · المتغيرات
 
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+متابعة تانية من غير ما تبان بتزن.
+
+A second follow-up that doesn't read as nagging.

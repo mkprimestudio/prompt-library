@@ -16,3 +16,9 @@ Write a job description for [ROLE] at [COMPANY]. Include what the person owns, 5
 
 - `[COMPANY]`
 - `[ROLE]`
+
+## Note · ملاحظة
+
+وصف وظيفة بيجيب المتقدمين الصح.
+
+A job description that brings the right applicants.

@@ -16,3 +16,9 @@ Write a reply to [CUSTOMER] denying a refund because [REASON] while keeping them
 
 - `[CUSTOMER]`
 - `[REASON]`
+
+## Note · ملاحظة
+
+رفض استرداد من غير ما تخسر العميل.
+
+A refund refusal that doesn't lose the customer.

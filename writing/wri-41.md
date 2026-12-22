@@ -16,3 +16,9 @@ Write a proposal for [CLIENT] for [PROJECT]. Sections: their goal in their words
 
 - `[CLIENT]`
 - `[PROJECT]`
+
+## Note · ملاحظة
+
+عرض عميل بيوضّح النطاق والسعر من غير لبس.
+
+A client proposal that makes scope and price unambiguous.

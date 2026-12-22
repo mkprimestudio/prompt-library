@@ -15,3 +15,9 @@ Write a content brief for a writer about [TOPIC]. Include the reader and their p
 ## Variables · المتغيرات
 
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+بريف محتوى بيخلّي الكاتب يجيب من الأول.
+
+A content brief that gets the writer there on the first try.

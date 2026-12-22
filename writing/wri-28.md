@@ -16,3 +16,9 @@ Write a LinkedIn post about [EXPERIENCE] with a lesson for [AUDIENCE]. The first
 
 - `[AUDIENCE]`
 - `[EXPERIENCE]`
+
+## Note · ملاحظة
+
+بوست لينكدإن بيقرأه الناس للآخر.
+
+A LinkedIn post people read to the end.

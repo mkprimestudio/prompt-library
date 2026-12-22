@@ -16,3 +16,9 @@ Write a firm, polite complaint letter to [COMPANY] asking for a refund on [ORDER
 
 - `[COMPANY]`
 - `[ORDER]`
+
+## Note · ملاحظة
+
+شكوى بترجّع الفلوس من غير ما تتخانق.
+
+A complaint that gets the refund without a fight.

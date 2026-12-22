@@ -15,3 +15,9 @@ Localize this Arabic copy for two audiences, Gulf and Egyptian: [PASTE]. Keep me
 ## Variables · المتغيرات
 
 - `[PASTE]`
+
+## Note · ملاحظة
+
+نسختين من نفس النص: خليجي ومصري.
+
+Two versions of one text: Gulf and Egyptian Arabic.

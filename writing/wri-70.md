@@ -15,3 +15,9 @@ Write an SEO outline for [KEYWORD]. Include search intent in one line, 6 H2 sect
 ## Variables · المتغيرات
 
 - `[KEYWORD]`
+
+## Note · ملاحظة
+
+مخطط مقال SEO جاهز للكتابة.
+
+An SEO outline with entities, ready to write.

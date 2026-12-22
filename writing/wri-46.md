@@ -15,3 +15,9 @@ Write my bio in 3 lengths, 25, 60 and 150 words, from these facts: [PASTE]. Firs
 ## Variables · المتغيرات
 
 - `[PASTE]`
+
+## Note · ملاحظة
+
+نبذة شخصية بثلاث أطوال للبروفايل والبايو.
+
+A personal bio in three lengths for profile and byline.

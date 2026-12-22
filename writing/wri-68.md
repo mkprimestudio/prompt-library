@@ -15,3 +15,9 @@ Write 15 headlines for [TOPIC] using different formulas: how-to, number, questio
 ## Variables · المتغيرات
 
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+15 عنوان بصيغ مختلفة تختار منهم.
+
+Fifteen headlines in different formulas to pick from.

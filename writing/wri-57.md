@@ -15,3 +15,9 @@ Write a 3-email onboarding sequence for [PRODUCT]. Email 1 on day 0 gives one fi
 ## Variables · المتغيرات
 
 - `[PRODUCT]`
+
+## Note · ملاحظة
+
+سلسلة ترحيب بتخلّي المستخدم يكمل.
+
+An onboarding sequence that gets users to finish.

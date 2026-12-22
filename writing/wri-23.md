@@ -16,3 +16,9 @@ Write an email apologising for a [N] day delay on [DELIVERABLE]. Take responsibi
 
 - `[DELIVERABLE]`
 - `[N]`
+
+## Note · ملاحظة
+
+اعتذار بيحافظ على العميل بدل ما يخسره.
+
+An apology that keeps the client instead of losing them.

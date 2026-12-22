@@ -16,3 +16,9 @@ Write a 7-slide Instagram carousel about [TOPIC] for [AUDIENCE]. Slide 1 is a pr
 
 - `[AUDIENCE]`
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+كاروسيل إنستجرام جاهز للتصميم.
+
+An Instagram carousel ready to design.

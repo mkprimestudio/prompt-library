@@ -16,3 +16,9 @@ Write a YouTube script for a [LENGTH] video titled [TITLE]. First 15 seconds: th
 
 - `[LENGTH]`
 - `[TITLE]`
+
+## Note · ملاحظة
+
+سكربت يوتيوب بيمسك المشاهد من أول ثانية.
+
+A YouTube script that hooks in the first second.

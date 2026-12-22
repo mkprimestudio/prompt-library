@@ -16,3 +16,9 @@ Write a 45-minute agenda for a meeting about [TOPIC] with [ATTENDEES]. For each 
 
 - `[ATTENDEES]`
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+أجندة بتمنع الاجتماع إنه يلف في نفس المكان.
+
+An agenda that stops the meeting going in circles.

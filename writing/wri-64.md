@@ -15,3 +15,9 @@ Rewrite this text for a smart reader who doesn't know the field: [PASTE]. Replac
 ## Variables · المتغيرات
 
 - `[PASTE]`
+
+## Note · ملاحظة
+
+تحويل النص المتخصص لكلام يفهمه أي حد.
+
+Turn specialist text into plain language.

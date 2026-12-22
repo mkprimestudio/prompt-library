@@ -15,3 +15,9 @@ Write a win-back email to a customer who has not bought in [MONTHS]. Acknowledge
 ## Variables · المتغيرات
 
 - `[MONTHS]`
+
+## Note · ملاحظة
+
+إيميل بيرجّع عميل قديم.
+
+An email that brings an old customer back.

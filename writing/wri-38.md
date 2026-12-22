@@ -17,3 +17,9 @@ Write a press release for [ANNOUNCEMENT] from [COMPANY]. Headline with the news,
 - `[ANNOUNCEMENT]`
 - `[COMPANY]`
 - `[SPOKESPERSON]`
+
+## Note · ملاحظة
+
+بيان صحفي جاهز للإرسال للصحافة.
+
+A press release ready to send to journalists.

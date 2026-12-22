@@ -18,3 +18,9 @@ Write a one-page case study: client [NAME OR TYPE], problem [PROBLEM], what we d
 - `[NUMBERS]`
 - `[PROBLEM]`
 - `[STEPS]`
+
+## Note · ملاحظة
+
+دراسة حالة بتبيع بدل ما تحكي.
+
+A case study that sells instead of just narrating.

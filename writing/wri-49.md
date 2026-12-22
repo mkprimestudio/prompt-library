@@ -15,3 +15,9 @@ Write a reply to this customer complaint: [PASTE]. Open by naming their problem 
 ## Variables · المتغيرات
 
 - `[PASTE]`
+
+## Note · ملاحظة
+
+رد خدمة عملاء بيهدي المشكلة.
+
+A support reply that calms the problem down.

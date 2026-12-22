@@ -16,3 +16,9 @@ Write a user-facing changelog entry for [VERSION] from these changes: [PASTE]. G
 
 - `[PASTE]`
 - `[VERSION]`
+
+## Note · ملاحظة
+
+تحديث إصدار يفهمه المستخدم.
+
+A release note users can actually follow.

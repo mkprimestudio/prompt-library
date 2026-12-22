@@ -16,3 +16,9 @@ Write 5 versions of a landing page hero for [PRODUCT] aimed at [AUDIENCE]: headl
 
 - `[AUDIENCE]`
 - `[PRODUCT]`
+
+## Note · ملاحظة
+
+5 نسخ هيرو تختار منهم وتعمل A/B.
+
+Five hero variants to pick from and A/B test.

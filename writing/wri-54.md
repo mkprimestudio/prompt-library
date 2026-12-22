@@ -15,3 +15,9 @@ Write an email announcing [FEATURE] to existing users. Subject under 45 characte
 ## Variables · المتغيرات
 
 - `[FEATURE]`
+
+## Note · ملاحظة
+
+إعلان ميزة جديدة للمستخدمين الحاليين.
+
+A new-feature announcement for existing users.

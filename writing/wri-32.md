@@ -15,3 +15,9 @@ Write a 15-second short video script about [TOPIC]. Beats: 0-3s hook line, 3-10s
 ## Variables · المتغيرات
 
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+ريلز 15 ثانية بالتصوير والنص على الشاشة.
+
+A 15-second Reels script with shots and on-screen text.

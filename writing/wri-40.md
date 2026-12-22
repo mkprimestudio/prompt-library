@@ -15,3 +15,9 @@ Write an email asking a happy client [NAME] for a testimonial. Make it easy: 3 s
 ## Variables · المتغيرات
 
 - `[NAME]`
+
+## Note · ملاحظة
+
+إيميل بيجيب شهادات عملاء من غير إحراج.
+
+An email that gets testimonials without the awkwardness.

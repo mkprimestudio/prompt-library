@@ -15,3 +15,9 @@ Write SEO meta titles and descriptions for [PAGE TOPIC]. Give 5 title options un
 ## Variables · المتغيرات
 
 - `[PAGE TOPIC]`
+
+## Note · ملاحظة
+
+ميتا تاجز جاهزة للـSEO.
+
+Meta titles and descriptions ready for SEO.

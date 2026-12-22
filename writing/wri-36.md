@@ -15,3 +15,9 @@ From these customer reviews [PASTE], write an FAQ of 8 questions real buyers ask
 ## Variables · المتغيرات
 
 - `[PASTE]`
+
+## Note · ملاحظة
+
+أسئلة شائعة من كلام العملاء الحقيقي.
+
+An FAQ built from what customers actually say.

@@ -16,3 +16,9 @@ Write a comparison section: [OUR PRODUCT] versus [COMPETITOR]. Table of 6 criter
 
 - `[COMPETITOR]`
 - `[OUR PRODUCT]`
+
+## Note · ملاحظة
+
+صفحة مقارنة صادقة بتكسب الثقة.
+
+An honest comparison page that earns trust.

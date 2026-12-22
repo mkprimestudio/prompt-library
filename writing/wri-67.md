@@ -15,3 +15,9 @@ Audit this draft for claims that could get us in trouble: [PASTE]. List every cl
 ## Variables · المتغيرات
 
 - `[PASTE]`
+
+## Note · ملاحظة
+
+فحص ادعاءات النص قبل النشر.
+
+Check the claims before you publish.

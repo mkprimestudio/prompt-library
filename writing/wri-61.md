@@ -15,3 +15,9 @@ Write a 30-second radio or audio ad for [PRODUCT], about 70 words. First 3 secon
 ## Variables · المتغيرات
 
 - `[PRODUCT]`
+
+## Note · ملاحظة
+
+إعلان صوتي 30 ثانية للراديو أو البودكاست.
+
+A 30-second audio ad for radio or podcast.

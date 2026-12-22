@@ -16,3 +16,9 @@ Write a recommendation letter for [NAME] applying to [ROLE OR PROGRAM]. One para
 
 - `[NAME]`
 - `[ROLE OR PROGRAM]`
+
+## Note · ملاحظة
+
+خطاب توصية بدليل مش مجاملات.
+
+A recommendation letter with evidence, not flattery.

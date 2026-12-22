@@ -15,3 +15,9 @@ Write a 2-3 minute wedding speech from [RELATIONSHIP TO COUPLE]. Open with a spe
 ## Variables · المتغيرات
 
 - `[RELATIONSHIP TO COUPLE]`
+
+## Note · ملاحظة
+
+كلمة زفاف حقيقية مش كلام محفوظ.
+
+A wedding speech that sounds real, not memorised.

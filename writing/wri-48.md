@@ -16,3 +16,9 @@ Write a condolence message to [NAME] who lost [RELATIONSHIP]. Short and warm, no
 
 - `[NAME]`
 - `[RELATIONSHIP]`
+
+## Note · ملاحظة
+
+رسالة عزاء بكلام إنساني مش جاهز.
+
+A condolence message in human words, not a template.

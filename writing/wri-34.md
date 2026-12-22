@@ -16,3 +16,9 @@ Write a weekly newsletter issue about [TOPIC] for [AUDIENCE]. Structure: subject
 
 - `[AUDIENCE]`
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+نشرة أسبوعية كاملة في عدد واحد.
+
+A whole weekly newsletter in one issue.

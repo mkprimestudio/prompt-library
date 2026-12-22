@@ -15,3 +15,9 @@ Write the same message 5 ways for A/B testing: [MESSAGE]. Tones: direct, warm, f
 ## Variables · المتغيرات
 
 - `[MESSAGE]`
+
+## Note · ملاحظة
+
+5 نبرات لنفس الرسالة للاختيار أو الاختبار.
+
+The same message in five tones, to choose from or test.

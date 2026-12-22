@@ -15,3 +15,9 @@ Write a one-page tone-of-voice guide for [BRAND]: 3 words we are, 3 we are not, 
 ## Variables · المتغيرات
 
 - `[BRAND]`
+
+## Note · ملاحظة
+
+دليل نبرة موحّد لأي حد بيكتب باسم البراند.
+
+One tone-of-voice guide for anyone writing as the brand.

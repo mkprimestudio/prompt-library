@@ -16,3 +16,9 @@ Write my self-review for [PERIOD] as a [ROLE]. Structure: 3 results with numbers
 
 - `[PERIOD]`
 - `[ROLE]`
+
+## Note · ملاحظة
+
+تقييم ذاتي بأرقام بدل كلام عام.
+
+A self-review with numbers instead of generalities.

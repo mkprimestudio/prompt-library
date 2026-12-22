@@ -15,3 +15,9 @@ Turn this article into a 7-post X thread: [PASTE OR LINK]. Post 1 is the payoff 
 ## Variables · المتغيرات
 
 - `[PASTE OR LINK]`
+
+## Note · ملاحظة
+
+ثريد من مقال من غير ما تفقد المعنى.
+
+A thread from an article without losing the point.

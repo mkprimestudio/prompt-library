@@ -15,3 +15,9 @@ Write a 10-question FAQ for [SERVICE] for the website. Use the questions people 
 ## Variables · المتغيرات
 
 - `[SERVICE]`
+
+## Note · ملاحظة
+
+أسئلة شائعة بتمنع أسئلة ما قبل الدفع.
+
+An FAQ page that answers the questions people ask before paying.

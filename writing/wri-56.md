@@ -15,3 +15,9 @@ Write microcopy for [PRODUCT] screens: 3 error messages with what happened and w
 ## Variables · المتغيرات
 
 - `[PRODUCT]`
+
+## Note · ملاحظة
+
+نصوص الأخطاء والحالات الفاضية في التطبيق.
+
+Error and empty-state copy for the app.

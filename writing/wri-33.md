@@ -17,3 +17,9 @@ Write show notes for an episode about [TOPIC] with guest [NAME]. Include a 2-sen
 - `[NAME]`
 - `[PASTE]`
 - `[TOPIC]`
+
+## Note · ملاحظة
+
+شو نوتس بودكاست كاملة من مخطط الحلقة.
+
+Full podcast show notes from an episode outline.

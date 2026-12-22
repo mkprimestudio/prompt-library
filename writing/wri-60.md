@@ -16,3 +16,9 @@ Write an objection-handling section for a sales page selling [PRODUCT] at [PRICE
 
 - `[PRICE]`
 - `[PRODUCT]`
+
+## Note · ملاحظة
+
+قسم بيرد على اعتراضات المشتري قبل ما يسأل.
+
+A section that answers buyer objections before they ask.

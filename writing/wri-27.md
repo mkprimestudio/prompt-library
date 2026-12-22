@@ -15,3 +15,9 @@ Turn these notes into meeting minutes: [PASTE NOTES]. Sections: attendees, decis
 ## Variables · المتغيرات
 
 - `[PASTE NOTES]`
+
+## Note · ملاحظة
+
+محضر اجتماع جاهز للإرسال من ملاحظات مبعترة.
+
+Sendable minutes built from scattered notes.
