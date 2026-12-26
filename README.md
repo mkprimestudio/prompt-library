@@ -1,22 +1,42 @@
-# Prompt Library · مكتبة البرومبتات
+<div align="center">
 
-**520 ready-to-use AI prompts in 18 categories — Arabic and English, one Markdown file each.**
+<img src="banner.png" alt="Prompt Library: 520 ready-to-use AI prompts, Arabic and English" width="1200">
 
-A prompt you can copy, fill in, and paste into any AI tool. Every prompt lives in its own file with the English text, the Arabic text, and the variables you need to fill. The same library is browsable and searchable at **[piclabs.app/prompts](https://piclabs.app/prompts)**.
+<h1>520 AI prompts you can copy, fill in and paste.</h1>
 
-## What's inside
+<p>
+  <a href="https://piclabs.app/prompts"><img src="https://img.shields.io/badge/browse%20online-piclabs.app%2Fprompts-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Browse the library online"></a>
+  <a href="https://github.com/mkprimestudio/prompt-library"><img src="https://img.shields.io/badge/source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-22C55E?style=for-the-badge" alt="License: CC0 1.0"></a>
+</p>
 
-- 520 prompts, 18 category folders — every file holds the title, the English prompt, the Arabic prompt and its `[VARIABLES]`.
-- Written to be specific: a role, a structure, and an output shape, not one vague line.
-- Works with ChatGPT, Claude, Gemini or any other assistant.
-- Arabic prompts are written in natural Arabic, not machine-translated from the English.
+</div>
+
+520 ready-to-use AI prompts in 18 categories, Arabic and English, one Markdown file each.
+Every prompt has a role, a structure and an output shape, with `[VARIABLES]` you fill in before pasting it into ChatGPT, Claude, Gemini or any other assistant.
+
+<a href="https://piclabs.app/prompts"><img src="prompts.png" alt="The same library on piclabs.app/prompts" width="900"></a>
+
+## Who it's for
+
+- People who open a chat box, know what they want, and get a vague answer: a prompt with a role and a shape fixes most of that.
+- Arabic speakers who want prompts written in natural Arabic, not machine-translated from English.
+- Anyone who would rather browse a folder and copy a file than write prompts from scratch every time.
 
 ## How to use it
 
 1. Browse the table below and open the folder for what you need.
-2. Open a prompt file, copy the English or the Arabic text.
+2. Open a prompt file and copy the English or the Arabic text.
 3. Replace every `[VARIABLE]` with your own details (the variables are listed at the bottom of each file).
 4. Paste it into your AI tool. Add context, files or examples when the prompt asks for them.
+
+The same library is browsable and searchable at **[piclabs.app/prompts](https://piclabs.app/prompts)**.
+
+## What's inside
+
+- 520 prompts, 18 category folders. Every file holds the title, the English prompt, the Arabic prompt and its `[VARIABLES]`.
+- Written to be specific: a role, a structure, and an output shape, not one vague line.
+- Works with ChatGPT, Claude, Gemini or any other assistant.
 
 ## Categories
 
@@ -44,30 +64,35 @@ A prompt you can copy, fill in, and paste into any AI tool. Every prompt lives i
 
 ## License
 
-[CC0 1.0](LICENSE) — public domain. Use, change and share these prompts freely, no attribution needed. Made by **Mohamed Kamal**.
+[CC0 1.0](LICENSE), public domain. Use, change and share these prompts freely, no attribution needed. Made by **Mohamed Kamal**.
 
 ---
 
+<div dir="rtl">
+
 ## العربية
 
-**520 برومبت جاهز للذكاء الاصطناعي في 18 قسم — عربي وإنجليزي، كل برومبت في ملف ماركداون لوحده.**
+520 برومبت جاهز للذكاء الاصطناعي في 18 قسم، عربي وإنجليزي، كل برومبت في ملف ماركداون لوحده.
 
 البرومبت بيتنسخ ويتظبط ويتلزق في أي أداة ذكاء اصطناعي. كل ملف فيه العنوان، النص الإنجليزي، النص العربي، والمتغيرات اللي تملّيها. نفس المكتبة موجودة للتصفح والبحث على **[piclabs.app/prompts](https://piclabs.app/prompts)**.
 
+### لمين المكتبة
+
+- اللي بيفتح الشات ويكتب طلبه ويطلع له رد عام مش مفيد. البرومبت اللي فيه دور وبنية وشكل مخرجات بيحل معظم المشكلة دي.
+- اللي عايز برومبتات مكتوبة بعربي طبيعي، مش مترجمة آليًا من الإنجليزي.
+- اللي يفضّل يتصفح مجلد وينسخ ملف، بدل ما يكتب برومبت من الصفر كل مرة.
+
+### إزاي تستخدمها
+
+1. بص على الجدول اللي فوق وافتح المجلد اللي محتاجه.
+2. افتح ملف البرومبت وانسخ النص الإنجليزي أو العربي.
+3. بدّل كل `[متغير]` بتفاصيلك، والمتغيرات مكتوبة في آخر كل ملف.
+4. الزقه في أداة الذكاء الاصطناعي بتاعتك، وضيف سياق أو ملفات لو البرومبت بيطلبها.
+
 ### إيه اللي جواها
 
-- 520 برومبت في 18 مجلد أقسام — كل ملف فيه العنوان والنص الإنجليزي والنص العربي والمتغيرات `[بين الأقواس]`.
-- كل برومبت محدد: دور، وبنية، وشكل المخرجات — مش سطر مبهم.
-- شغالة مع ChatGPT وClaude وGemini وأي مساعد تاني.
-- البرومبتات العربية مكتوبة بعربي طبيعي، مش مترجمة آليًا من الإنجليزي.
+- 520 برومبت في 18 مجلد أقسام. كل ملف فيه العنوان والنص الإنجليزي والنص العربي والمتغيرات `[بين الأقواس]`.
+- كل برومبت محدد: دور، وبنية، وشكل المخرجات.
+- تشتغل مع ChatGPT وClaude وGemini وأي مساعد تاني.
 
-### طريقة الاستخدام
-
-1. شوف الجدول تحت وافتح مجلد القسم اللي محتاجه.
-2. افتح ملف البرومبت وانسخ النص الإنجليزي أو العربي.
-3. بدّل كل `[متغير]` بتفاصيلك (المتغيرات مكتوبة في آخر كل ملف).
-4. الزقه في أداة الذكاء الاصطناعي. ضيف سياق أو ملفات أو أمثلة لو البرومبت بيطلبها.
-
-### الترخيص
-
-[CC0 1.0](LICENSE) — ملك عام. استخدم وعدّل وشارك البرومبتات بحرية، بدون ذكر المصدر. من صناعة **محمد كمال**.
+</div>
